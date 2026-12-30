@@ -10,6 +10,8 @@ This paper introduces DeSTA2, a novel approach for developing instruction-follow
 
 ![model](assets/images/model.png)
 
+To compare the [demo notebook](demo.ipynb) with the [app](app.py), use one recording, one prompt and the same model revision. Check the audio sampling rate and rendered prompt in both paths before attributing an answer difference to the model. [Model code](desta) · [Installation metadata](setup.py)
+
 ### Demo
 
 https://github.com/user-attachments/assets/20adfd47-1259-4cdd-9602-306d0d29711b
